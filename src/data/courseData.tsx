@@ -1,7 +1,7 @@
 import React from "react";
 import { FileCode, Code, Layers, Users, Calendar, Laptop, Coffee, Cpu } from "lucide-react";
 
-export type CourseLevel = "Cơ bản" | "Trung bình" | "Nâng cao";
+export type CourseLevel = "Cơ bản" | "Trung bình" | "Trung Cấp" | "Nâng cao";
 
 export interface Course {
   id: string;
@@ -707,7 +707,7 @@ export const courseData: Course[] = [
       "Quản lý các phiên bản thay đổi tiện lợi, nhanh chóng",
       "Hỗ trợ 1-1 từ giảng viên",
     ],
-    price: "3.000.000đ",
+    price: "3.500.000đ",
     updateDate: "12/2025",
     students: 10000,
     learningOutcomes: [
@@ -1093,7 +1093,7 @@ export const courseData: Course[] = [
     id: "cpp-advanced",
     title: "Khóa Học C++ Trung Cấp",
     description: "Chinh phục C++ chuyên sâu: OOP, Template, STL, xử lý ngoại lệ, File I/O và dự án tổng hợp thực tế.",
-    level: "Nâng cao",
+    level: "Trung Cấp",
     icon: <Cpu className="h-6 w-6 text-brand-blue" />,
     features: [
       "OOP C++: Class, Kế thừa, Đa hình, vtable",
