@@ -10,12 +10,13 @@ import {
 } from "@/components/ui/card";
 import { CheckCircle, MessageCircle } from "lucide-react";
 import { Link } from "react-router-dom";
+import type { CourseLevel } from "@/data/courseData";
 
 interface CourseCardProps {
   id: string;
   title: string;
   description: string;
-  level: "Cơ bản" | "Trung bình" | "Nâng cao";
+  level: CourseLevel;
   icon: React.ReactNode;
   features: string[];
   price: string;

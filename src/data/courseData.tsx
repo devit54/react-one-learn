@@ -546,6 +546,146 @@ export const courseData: Course[] = [
     ],
   },
   {
+    id: "react-advanced",
+    title: "React Nâng Cao",
+    description:
+      "Khóa học chuyên đề: TypeScript, thư viện UI, quản lý form & state, Postgres với Neon, tối ưu performance và deploy lên Vercel qua một dự án thực tế.",
+    level: "Nâng cao",
+    icon: <Layers className="h-6 w-6 text-brand-blue" />,
+    features: [
+      "Xây dựng bộ component chuyên nghiệp với TypeScript",
+      "MUI, Ant Design, Tailwind CSS, shadcn/ui",
+      "React Hook Form, TanStack Form & Zustand",
+      "Postgres với Neon, deploy lên Vercel",
+      "Hỗ trợ 1-1 từ giảng viên",
+    ],
+    price: "9.500.000đ",
+    longDescription:
+      "Khóa học React Nâng Cao được thiết kế theo chuyên đề, tiếp nối khóa React. Xuyên suốt khóa học, bạn sẽ xây dựng một ứng dụng quản lý bán hàng hoàn chỉnh với Vite, React và TypeScript: từ bộ component dùng chung, giao diện với các thư viện UI phổ biến, quản lý form và state, backend với Vercel Functions và Postgres trên Neon, tối ưu performance bằng số liệu đo thực tế, cho đến khi deploy sản phẩm lên Vercel.",
+    duration: "45 giờ (18 buổi)",
+    updateDate: "12/2026",
+    learningOutcomes: [
+      "Sử dụng TypeScript thành thạo trong React và xây dựng bộ component có API rõ ràng, tái sử dụng cao.",
+      "Biết cách chọn và sử dụng các thư viện UI: MUI, Ant Design, Tailwind CSS, shadcn/ui.",
+      "Xây dựng form phức tạp với React Hook Form, TanStack Form và validation bằng Zod.",
+      "Quản lý state toàn cục và form nhiều bước với Zustand.",
+      "Thiết kế database Postgres trên Neon, dùng Drizzle ORM và viết API với Vercel Functions.",
+      "Đo đạc và tối ưu performance ứng dụng React bằng các ví dụ thực tế.",
+      "Deploy ứng dụng lên Vercel với preview deployment và biến môi trường.",
+      "Hoàn thành một ứng dụng thực tế đầy đủ từ frontend đến backend.",
+    ],
+    curriculum: [
+      {
+        title: "Chuyên đề 1: Xây Dựng Bộ Component Chuyên Nghiệp Với TypeScript (3 buổi)",
+        lessons: [
+          "TypeScript cho React: kiểu cho props, children, event, ref, ComponentProps.",
+          "Thiết kế API component: variants, sizes, polymorphic component (as prop), ref.",
+          "Generic components: Select<T>, Table<T> với kiểu cột được suy luận tự động.",
+          "Compound components (Tabs, Modal), controlled và uncontrolled component.",
+          "Accessibility cơ bản: ARIA, điều hướng bằng bàn phím, quản lý focus.",
+          "Tài liệu hoá component với Storybook, test với Vitest và Testing Library.",
+        ],
+      },
+      {
+        title: "Chuyên đề 2: Thư Viện UI (3 buổi)",
+        lessons: [
+          "Tailwind CSS: utility-first, theme, dark mode, cn(), tailwind-merge, cva.",
+          "shadcn/ui: cách hoạt động, tuỳ biến và mở rộng component dựa trên Radix.",
+          "Material-UI (MUI): theme, sx prop, DataGrid.",
+          "Ant Design: Table, Form, ConfigProvider cho ứng dụng quản trị.",
+          "So sánh 4 thư viện qua cùng một màn hình và cách chọn thư viện phù hợp.",
+        ],
+      },
+      {
+        title: "Chuyên đề 3: Quản Lý Form (2 buổi)",
+        lessons: [
+          "React Hook Form: register, Controller, useFieldArray, form động.",
+          "Validation với Zod và zodResolver.",
+          "TanStack Form: type-safe, validate theo field/form, validate bất đồng bộ.",
+          "So sánh React Hook Form và TanStack Form, tích hợp với bộ component đã xây.",
+        ],
+      },
+      {
+        title: "Chuyên đề 4: Quản Lý State & Form Với Zustand (2 buổi)",
+        lessons: [
+          "Tạo store, selector và tránh re-render không cần thiết.",
+          "Middleware: persist, devtools, immer; chia store thành slices.",
+          "Form nhiều bước (wizard) với Zustand kết hợp React Hook Form, lưu nháp.",
+          "Phân biệt server state và client state.",
+        ],
+      },
+      {
+        title: "Chuyên đề 5: Database Postgres Với Neon (2 buổi)",
+        lessons: [
+          "Neon: serverless Postgres, branching, connection pooling.",
+          "Thiết kế schema: users, products, orders, order_items.",
+          "Drizzle ORM: schema, migration, query với TypeScript.",
+          "Viết API với Vercel Functions và @neondatabase/serverless.",
+          "Biến môi trường, seed dữ liệu, phân trang và tìm kiếm.",
+        ],
+      },
+      {
+        title: "Chuyên đề 6: Tối Ưu Performance Qua Ví Dụ Thực Tế (2 buổi)",
+        lessons: [
+          "Công cụ đo: React DevTools Profiler, Lighthouse.",
+          "Xử lý re-render thừa: memo, useMemo, useCallback và React Compiler.",
+          "Danh sách lớn với virtualization (TanStack Virtual).",
+          "Tìm kiếm mượt với debounce, useDeferredValue, useTransition.",
+          "Code-splitting với lazy và Suspense, phân tích bundle, tối ưu ảnh.",
+        ],
+      },
+      {
+        title: "Chuyên đề 7: Deploy Lên Vercel (1 buổi)",
+        lessons: [
+          "Kết nối GitHub repo và preview deployment cho từng PR.",
+          "Cấu hình biến môi trường và tích hợp Neon.",
+          "Custom domain, xem log, Analytics và Speed Insights.",
+        ],
+      },
+      {
+        title: "Chuyên đề 8: Dự Án Thực Tế Cuối Khoá (3 buổi)",
+        lessons: [
+          "Hoàn thiện ứng dụng quản lý bán hàng: authentication, phân quyền.",
+          "Code review, refactor và viết tài liệu dự án.",
+          "Demo và bảo vệ đồ án cuối khoá.",
+        ],
+      },
+    ],
+    targetAudience: [
+      "Đã hoàn thành khóa React hoặc đã có kiến thức React cơ bản (Hooks, Router).",
+      "Lập trình viên frontend muốn nâng cao kỹ năng để làm dự án thực tế.",
+      "Người muốn tự xây dựng ứng dụng fullstack với React, Postgres và Vercel.",
+      "Đang đi làm và muốn tiến lên vị trí middle/senior frontend.",
+    ],
+    courseBenefits: [
+      {
+        title: "Học 1 Kèm 1 - Đảm bảo chất lượng Tốt Nhất",
+        details: [
+          "Bạn sẽ được theo sát và hỗ trợ 1-1 bởi giảng viên. Đảm bảo chất lượng học tập đạt kết quả tốt nhất.",
+          "Nếu HỌC CHẬM bạn không cần lo lắng không theo kịp chương trình, giảng viên sẽ đi chậm để đảm bảo bạn nắm chắc 100% kiến thức.",
+          "Nếu học nhanh, bạn có thể nhanh chóng kết thúc chương trình để đi làm công ty.",
+        ],
+        icon: <Users className="w-10 h-10 text-brand-blue" />,
+      },
+      {
+        title: "Học online - Tiết kiệm thời gian di chuyển",
+        details: [
+          "Thay vì phải di chuyển vất vả trên đường giữa dòng người đông đúc. Giờ đây, bạn chỉ cần mở laptop để bắt đầu học ngay tại nhà. Tiết kiệm thời gian, tránh căng thẳng, và tập trung hoàn toàn vào việc học!",
+        ],
+        icon: <Laptop className="w-10 h-10 text-brand-blue" />,
+      },
+      {
+        title: "Lịch học linh hoạt",
+        details: [
+          "LearnCode sắp xếp lịch học theo ý của bạn. Học đúng thời điểm mà bạn cảm thấy thoải mái nhất.",
+          "Dễ dàng thay đổi lịch học trong khi học nếu bạn có việc bận. Không làm gián đoạn tiến độ học tập của bạn.",
+          "LearnCode có thể sắp xếp thời gian học cho bạn từ 8h đến 23h, kể cả cuối tuần.",
+        ],
+        icon: <Calendar className="w-10 h-10 text-brand-blue" />,
+      },
+    ],
+  },
+  {
     id: "nextJs",
     title: "NextJs",
     description: "Xây dựng ứng dụng web hiện đại với Next.js",
